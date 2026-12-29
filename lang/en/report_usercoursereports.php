@@ -24,9 +24,7 @@
  *
  */
 
-
 defined('MOODLE_INTERNAL') || die();
-
 
 $string['accountconfirmed'] = 'Confirmed account';
 $string['accountconfirmed_any'] = 'Confirmed account - Any';
